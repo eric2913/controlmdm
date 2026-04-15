@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-brand-green: #1a2e26;
+  --color-brand-gold: #c4a464;
+  --color-brand-accent: #ffb800;
+  --color-brand-dark: #1a1a1a;
+  --color-brand-bg: #f8f9fa;
+  --color-brand-gray: #f1f3f5;
+  
+  --radius-brand: 2rem;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-brand-dark antialiased selection:bg-brand-green/20 selection:text-brand-green;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-200 rounded-full hover:bg-gray-300 transition-colors;
+}
+
+.shadow-soft {
+  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.05), 0 4px 10px -5px rgba(0, 0, 0, 0.02);
+}
+
+.brand-gradient {
+  background: linear-gradient(135deg, #1a2e26 0%, #2d5a50 100%);
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #c4a464 0%, #e2c285 100%);
+}

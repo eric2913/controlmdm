@@ -1,0 +1,5 @@
+{
+  "name": "MARDELMOTOS Delivery Analytics",
+  "description": "Analizador de métricas operativas para servicios de delivery basado en historiales de WhatsApp.",
+  "requestFramePermissions": ["geolocation"]
+}
